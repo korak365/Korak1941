@@ -1,0 +1,41 @@
+{
+  "title": "Input schema of the Tech Stack Detector",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "Seed career/job listing pages to start crawling (company career pages, Greenhouse/Lever listings, job boards).",
+      "editor": "requestListSources",
+      "prefill": [
+        { "url": "https://careers.google.com/jobs/results/" },
+        { "url": "https://boards.greenhouse.io" }
+      ]
+    },
+    "techKeywords": {
+      "title": "Tech keywords",
+      "type": "array",
+      "description": "List of technology keywords to detect in job descriptions (case-insensitive).",
+      "default": ["python", "javascript", "react", "node", "java", "aws", "docker", "kubernetes", "golang", "typescript"]
+    },
+    "minMatches": {
+      "title": "Minimum keyword matches",
+      "type": "integer",
+      "description": "Minimum number of distinct tech keywords to report a job as tech-relevant.",
+      "default": 1
+    },
+    "maxRequestsPerCrawl": {
+      "title": "Max Requests per Crawl",
+      "type": "integer",
+      "description": "Maximum number of requests that can be made by this crawler.",
+      "default": 200
+    },
+    "followInternalOnly": {
+      "title": "Follow internal links only",
+      "type": "boolean",
+      "description": "If true, only enqueue links that remain on the same host as the seed URL (safer for focused sites).",
+      "default": true
+    }
+  }
+}

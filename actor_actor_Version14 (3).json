@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "tech-stack-detector",
+  "title": "Tech Stack Detector",
+  "description": "Scrapes company career and job pages to detect which technologies companies are hiring for.",
+  "version": "0.0",
+  "meta": {
+    "templateId": "ai-generated-actor",
+    "generatedBy": "gpt-4o"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

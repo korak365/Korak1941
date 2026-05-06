@@ -1,0 +1,20 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": ["company", "jobTitle", "detectedTechs"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "company": { "label": "Company", "format": "text" },
+          "jobTitle": { "label": "Job Title", "format": "text" },
+          "detectedTechs": { "label": "Detected Technologies", "format": "array" }
+        }
+      }
+    }
+  }
+}
